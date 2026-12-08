@@ -1,0 +1,28 @@
+{
+  "library": "SLCB Library",
+  "location": "Bulanao, Tabuk City",
+  "books": [
+    {
+      "isbn": "978-971-0000-01",
+      "title": "Noli Me Tangere",
+      "year": 1887,
+      "available": true,
+      "copies": 3,
+      "genres": [
+        "Novel",
+        "Classic"
+      ]
+    },
+    {
+      "isbn": "978-971-0000-02",
+      "title": "El Filibusterismo",
+      "year": 1891,
+      "available": false,
+      "copies": 2,
+      "genres": [
+        "Novel",
+        "Classic"
+      ]
+    }
+  ]
+}
